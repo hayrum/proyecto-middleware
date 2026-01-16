@@ -1,0 +1,15 @@
+target/
+.git
+.gitignore
+.idea/
+.vscode/
+*.md
+.DS_Store
+node_modules/
+.classpath
+.project
+.settings/
+*.class
+*.log
+Dockerfile
+docker-compose.yml
