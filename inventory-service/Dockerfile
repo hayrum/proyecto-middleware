@@ -1,5 +1,5 @@
 # Stage 1: Build
-FROM maven:3.9-eclipse-temurin-21-alpine AS builder
+FROM maven:3.9-eclipse-temurin-17-alpine AS builder
 
 WORKDIR /build
 
@@ -15,8 +15,8 @@ COPY src ./src
 # Compilar y empaquetar
 RUN mvn clean package -DskipTests -q
 
-# Stage 2: Runtime
-FROM eclipse-temurin:21-jre-alpine
+# Stage 2: Runtime - Imagen base más ligera
+FROM eclipse-temurin:17-jre-alpine
 
 WORKDIR /app
 
